@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manejo de Abelhas - Ciclo Anual</title>
+    <link rel="stylesheet" href="src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>BeeFlow</h1>
+        <p class="subtitle">Manejo Apícola Inteligente & Ciclo Anual</p>
+    </header>
+
+    <main>
+        <section class="today-section" id="today-banner">
+            <div class="today-date" id="current-date-text">-- / --</div>
+            <div class="today-day-count" id="day-of-year-text">Carregando dia do ano...</div>
+        </section>
+
+        <section class="timeline-container">
+            <div class="timeline-track">
+                <div class="timeline-progress" id="timeline-progress"></div>
+                <div class="timeline-indicator" id="timeline-indicator"></div>
+            </div>
+        </section>
+
+        <section class="phases-grid" id="phases-container">
+            <!-- As fases serão injetadas aqui via JavaScript -->
+        </section>
+    </main>
+
+    <script type="module" src="src/app.js"></script>
+</body>
+</html>
